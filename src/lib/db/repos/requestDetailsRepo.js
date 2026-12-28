@@ -1,4 +1,5 @@
 import { getAdapter } from "../driver.js";
+import { redactReasoning } from "../../../../open-sse/utils/requestLogger.js";
 import { parseJson, stringifyJson } from "../helpers/jsonCol.js";
 
 const DEFAULT_MAX_RECORDS = 200;
